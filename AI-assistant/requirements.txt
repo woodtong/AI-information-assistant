@@ -1,0 +1,4 @@
+aiohttp>=3.9.0
+feedparser>=6.0.10
+pystray>=0.19.4
+Pillow>=9.0.0

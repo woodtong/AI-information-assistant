@@ -1,0 +1,344 @@
+15:46:12 [INFO] 🤖 AI 信息助手 v1.0 启动
+15:46:12 [INFO]    模型: qwen2.5:7b
+15:46:12 [INFO]    Ollama: http://localhost:11434
+15:46:12 [INFO] ==================================================
+15:46:12 [INFO] 🚀 开始执行一轮信息采集...
+15:46:12 [INFO] ==================================================
+15:46:12 [INFO] 开始爬取 5 个数据源...
+15:46:12 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+15:46:13 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+15:46:14 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+15:46:15 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+15:46:15 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+15:46:15 [ERROR] ❌ 异常退出: can't compare offset-naive and offset-aware datetimes
+Traceback (most recent call last):
+  File "E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\main.py", line 400, in main
+    asyncio.run(run_once())
+    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Python314\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\main.py", line 93, in run_once
+    articles_raw = await crawl_all()
+                   ^^^^^^^^^^^^^^^^^
+  File "E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\crawler.py", line 339, in crawl_all
+    all_articles.sort(key=lambda a: a.published, reverse=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: can't compare offset-naive and offset-aware datetimes
+15:47:05 [INFO] 🤖 AI 信息助手 v1.0 启动
+15:47:05 [INFO]    模型: qwen2.5:7b
+15:47:05 [INFO]    Ollama: http://localhost:11434
+15:47:05 [INFO] ==================================================
+15:47:05 [INFO] 🚀 开始执行一轮信息采集...
+15:47:05 [INFO] ==================================================
+15:47:05 [INFO] 开始爬取 5 个数据源...
+15:47:06 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+15:47:06 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+15:47:07 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+15:47:07 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+15:47:07 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+15:47:07 [INFO] ✅ 共获取 30 篇去重文章
+15:47:07 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+15:47:25 [INFO] ✅ 发现 5 篇感兴趣的文章，正在生成摘要...
+15:47:30 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+15:47:30 [INFO] 💾 保存了 5 篇新文章（0 篇已存在跳过）
+15:47:30 [INFO] 🔔 开始推送 5 条通知...
+15:47:30 [INFO] 🔔 推送: 📄 Google Chrome is killing all uBlock Origin bypasse...
+15:47:31 [WARNING] PowerShell Toast 返回: ERROR: 使用“1”个参数调用“CreateToastNotifier”时发生异常:“参数错误。
+
+applicationId”
+15:47:34 [INFO] 🔔 推送: 📄 Rich Sutton on AI creativity and discovery
+15:47:34 [WARNING] PowerShell Toast 返回: ERROR: 使用“1”个参数调用“CreateToastNotifier”时发生异常:“参数错误。
+
+applicationId”
+15:47:37 [INFO] 🔔 推送: 📄 The Role of Feedback Alignment in Self-Distillatio...
+15:47:38 [WARNING] PowerShell Toast 返回: ERROR: 使用“1”个参数调用“CreateToastNotifier”时发生异常:“参数错误。
+
+applicationId”
+15:47:41 [INFO] 🔔 推送: 📄 Overcoming Rank Collapse in Feedback Alignment
+15:47:42 [WARNING] PowerShell Toast 返回: ERROR: 使用“1”个参数调用“CreateToastNotifier”时发生异常:“参数错误。
+
+applicationId”
+15:47:45 [INFO] 🔔 推送: 📄 EEVEE: Towards Test-time Prompt Learning in the Re...
+15:47:46 [WARNING] PowerShell Toast 返回: ERROR: 使用“1”个参数调用“CreateToastNotifier”时发生异常:“参数错误。
+
+applicationId”
+15:47:46 [INFO] 
+📊 用户画像统计
+  兴趣关键词: 0 个
+  已推送: 0 次
+  点赞: 0 次
+  点踩: 0 次
+  推送准确率: 0.0%
+  热点关键词: 
+15:47:46 [INFO] ✅ 本轮完成：推送了 5 篇文章
+15:48:24 [INFO] 🤖 AI 信息助手 v1.0 启动
+15:48:24 [INFO]    模型: qwen2.5:7b
+15:48:24 [INFO]    Ollama: http://localhost:11434
+15:48:24 [INFO] ==================================================
+15:48:24 [INFO] 🚀 开始执行一轮信息采集...
+15:48:24 [INFO] ==================================================
+15:48:24 [INFO] 开始爬取 5 个数据源...
+15:48:24 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+15:48:25 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+15:48:25 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+15:48:26 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+15:48:40 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+15:48:40 [INFO] ✅ 共获取 30 篇去重文章
+15:48:40 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+15:48:58 [INFO] ✅ 发现 6 篇感兴趣的文章，正在生成摘要...
+15:49:04 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+15:49:04 [INFO] 💾 保存了 6 篇新文章（0 篇已存在跳过）
+15:49:04 [INFO] 🔔 开始推送 5 条通知...
+15:49:04 [INFO] 🔔 推送: 📄 A Unifying Lens on Supervised Fine-Tuning Through ...
+15:49:08 [INFO] 🔔 推送: 📄 ReasonAlloc: Hierarchical Decoding-Time KV Cache B...
+15:49:11 [INFO] 🔔 推送: 📄 ABC-Bench: An Agentic Bio-Capabilities Benchmark f...
+15:49:15 [INFO] 🔔 推送: 📄 EEVEE: Towards Test-time Prompt Learning in the Re...
+15:49:19 [INFO] 🔔 推送: 📄 Flaws in the LLM Automation Narrative
+15:49:19 [INFO] 
+📊 用户画像统计
+  兴趣关键词: 15 个
+  已推送: 0 次
+  点赞: 0 次
+  点踩: 0 次
+  推送准确率: 0.0%
+  热点关键词: 大语言模型(1.0), LLM(1.0), AI Agent(0.9), RAG(0.8), 机器学习(0.8)
+15:49:19 [INFO] ✅ 本轮完成：推送了 5 篇文章
+15:51:03 [INFO] 🤖 AI 信息助手 v1.0 启动
+15:51:03 [INFO]    模型: qwen2.5:7b
+15:51:03 [INFO]    Ollama: http://localhost:11434
+15:51:03 [INFO] ==================================================
+15:51:03 [INFO] 🚀 开始执行一轮信息采集...
+15:51:03 [INFO] ==================================================
+15:51:03 [INFO] 开始爬取 5 个数据源...
+15:51:03 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+15:51:04 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+15:51:05 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+15:51:05 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+15:51:06 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+15:51:06 [INFO] ✅ 共获取 30 篇去重文章
+15:51:06 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+15:51:23 [INFO] ✅ 发现 6 篇感兴趣的文章，正在生成摘要...
+15:51:29 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+15:51:29 [INFO] 💾 保存了 0 篇新文章（6 篇已存在跳过）
+15:51:29 [INFO] 📭 感兴趣的文章都已推送过
+15:53:26 [INFO] 🤖 AI 信息助手 v1.0 启动
+15:53:26 [INFO]    模型: qwen2.5:7b
+15:53:26 [INFO]    Ollama: http://localhost:11434
+15:53:26 [INFO] ==================================================
+15:53:26 [INFO] 🚀 开始执行一轮信息采集...
+15:53:26 [INFO] ==================================================
+15:53:26 [INFO] 开始爬取 5 个数据源...
+15:53:27 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+15:53:28 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+15:53:28 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+15:53:29 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+15:53:48 [ERROR] RSS 请求失败 https://hnrss.org/frontpage?count=15: Cannot connect to host hnrss.org:443 ssl:default [信号灯超时时间已到]
+15:53:48 [INFO] 📥 从 [Hacker News Top] 获取到 0 篇文章
+15:53:48 [INFO] ✅ 共获取 30 篇去重文章
+15:53:48 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+15:54:05 [INFO] ✅ 发现 6 篇感兴趣的文章，正在生成摘要...
+15:54:11 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+15:54:11 [INFO] 💾 保存了 6 篇新文章（0 篇已存在跳过）
+15:54:11 [INFO] 🔔 开始推送 5 条通知...
+15:54:11 [INFO] 🔔 推送: 📄 A Unifying Lens on Supervised Fine-Tuning Through ...
+15:54:11 [WARNING] ⚠️ notify-py 通知失败: 'NoneType' object has no attribute 'endswith'
+15:54:14 [INFO] 🔔 推送: 📄 EEVEE: Towards Test-time Prompt Learning in the Re...
+15:54:14 [WARNING] ⚠️ notify-py 通知失败: 'NoneType' object has no attribute 'endswith'
+15:54:17 [INFO] 🔔 推送: 📄 ReasonAlloc: Hierarchical Decoding-Time KV Cache B...
+15:54:17 [WARNING] ⚠️ notify-py 通知失败: 'NoneType' object has no attribute 'endswith'
+15:54:20 [INFO] 🔔 推送: 📄 ABC-Bench: An Agentic Bio-Capabilities Benchmark f...
+15:54:20 [WARNING] ⚠️ notify-py 通知失败: 'NoneType' object has no attribute 'endswith'
+15:54:23 [INFO] 🔔 推送: 📄 Predicting Future Behaviors in Reasoning Models En...
+15:54:23 [WARNING] ⚠️ notify-py 通知失败: 'NoneType' object has no attribute 'endswith'
+15:54:23 [INFO] 
+📊 用户画像统计
+  兴趣关键词: 15 个
+  已推送: 0 次
+  点赞: 0 次
+  点踩: 0 次
+  推送准确率: 0.0%
+  热点关键词: 大语言模型(1.0), LLM(1.0), AI Agent(0.9), RAG(0.8), 机器学习(0.8)
+15:54:23 [INFO] ✅ 本轮完成：推送了 5 篇文章
+15:54:49 [INFO] 🤖 AI 信息助手 v1.0 启动
+15:54:49 [INFO]    模型: qwen2.5:7b
+15:54:49 [INFO]    Ollama: http://localhost:11434
+15:54:49 [INFO] ==================================================
+15:54:49 [INFO] 🚀 开始执行一轮信息采集...
+15:54:49 [INFO] ==================================================
+15:54:49 [INFO] 开始爬取 5 个数据源...
+15:54:49 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+15:54:50 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+15:54:51 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+15:54:51 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+15:54:53 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+15:54:53 [INFO] ✅ 共获取 30 篇去重文章
+15:54:53 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+15:55:10 [INFO] ✅ 发现 6 篇感兴趣的文章，正在生成摘要...
+15:55:16 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+15:55:16 [INFO] 💾 保存了 6 篇新文章（0 篇已存在跳过）
+15:55:16 [INFO] 🔔 开始推送 5 条通知...
+15:55:16 [INFO] 🔔 推送: 📄 A Unifying Lens on Supervised Fine-Tuning Through ...
+15:55:16 [INFO]    ✅ Toast 已发送
+15:55:19 [INFO] 🔔 推送: 📄 ReasonAlloc: Hierarchical Decoding-Time KV Cache B...
+15:55:19 [INFO]    ✅ Toast 已发送
+15:55:22 [INFO] 🔔 推送: 📄 ABC-Bench: An Agentic Bio-Capabilities Benchmark f...
+15:55:22 [INFO]    ✅ Toast 已发送
+15:55:25 [INFO] 🔔 推送: 📄 EEVEE: Towards Test-time Prompt Learning in the Re...
+15:55:25 [INFO]    ✅ Toast 已发送
+15:55:28 [INFO] 🔔 推送: 📄 Flaws in the LLM Automation Narrative
+15:55:28 [INFO]    ✅ Toast 已发送
+15:55:28 [INFO] 
+📊 用户画像统计
+  兴趣关键词: 15 个
+  已推送: 0 次
+  点赞: 0 次
+  点踩: 0 次
+  推送准确率: 0.0%
+  热点关键词: 大语言模型(1.0), LLM(1.0), AI Agent(0.9), RAG(0.8), 机器学习(0.8)
+15:55:28 [INFO] ✅ 本轮完成：推送了 5 篇文章
+16:13:37 [INFO] 🤖 AI 信息助手 v2.0 启动
+16:13:37 [INFO]    模型: qwen2.5:7b
+16:13:37 [INFO]    Ollama: http://localhost:11434
+16:13:37 [DEBUG] Using proactor: IocpProactor
+16:13:37 [INFO] ==================================================
+16:13:37 [INFO] 🚀 开始执行一轮信息采集...
+16:13:37 [INFO] ==================================================
+16:13:37 [INFO] 开始爬取 6 个数据源...
+16:13:37 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+16:13:38 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+16:13:39 [ERROR] RSS 请求失败 https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg: Cannot connect to host www.youtube.com:443 ssl:default [远程计算机拒绝网络连接。]
+16:13:39 [INFO] 📥 从 [YouTube · Two Minute Papers] 获取到 0 篇文章
+16:13:40 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+16:13:40 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+16:13:48 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+16:13:48 [INFO] ✅ 共获取 30 篇去重文章
+16:13:48 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+16:14:11 [INFO] ✅ 发现 5 篇感兴趣的文章，正在生成摘要...
+16:14:15 [INFO] 📊 动态限流: 3 篇 → 推送 3 篇 (惩罚步长=0.02, 阈值=0.5)
+16:14:15 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+16:14:15 [INFO] 💾 保存了 0 篇新文章（5 篇已存在跳过）
+16:14:15 [INFO] 📭 感兴趣的文章都已推送过
+16:17:32 [INFO] 🤖 AI 信息助手 v2.0 启动
+16:17:32 [INFO]    模型: qwen2.5:7b
+16:17:32 [INFO]    Ollama: http://localhost:11434
+16:17:32 [INFO] ==================================================
+16:17:32 [INFO] 🚀 开始执行一轮信息采集...
+16:17:32 [INFO] ==================================================
+16:17:32 [INFO] 开始爬取 6 个数据源...
+16:17:33 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+16:17:33 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+16:17:34 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+16:17:34 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+16:17:34 [ERROR] RSS 请求失败 https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg: Cannot connect to host www.youtube.com:443 ssl:default [远程计算机拒绝网络连接。]
+16:17:34 [INFO] 📥 从 [YouTube · Two Minute Papers] 获取到 0 篇文章
+16:17:35 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+16:17:35 [INFO] ✅ 共获取 30 篇去重文章
+16:17:35 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+16:17:53 [INFO] ✅ 发现 6 篇感兴趣的文章，正在生成摘要...
+16:17:58 [INFO] 📊 动态限流: 2 篇 → 推送 2 篇 (惩罚步长=0.02, 阈值=0.5)
+16:17:58 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+16:17:58 [INFO] 💾 保存了 0 篇新文章（6 篇已存在跳过）
+16:17:58 [INFO] 📭 感兴趣的文章都已推送过
+16:29:24 [INFO] AI 信息助手 v2.1 启动
+16:29:24 [INFO]    模型: qwen2.5:7b
+16:29:24 [INFO]    Ollama: http://localhost:11434
+16:29:24 [DEBUG] Using proactor: IocpProactor
+16:29:24 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+16:29:24 [INFO] ==================================================
+16:29:24 [INFO] 🚀 开始执行一轮信息采集...
+16:29:24 [INFO] ==================================================
+16:29:24 [INFO] 开始爬取 6 个数据源...
+16:29:24 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+16:29:26 [INFO] 📥 从 [Hacker News Top] 获取到 15 篇文章
+16:29:26 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+16:29:26 [ERROR] RSS 请求失败 https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg: Cannot connect to host www.youtube.com:443 ssl:default [远程计算机拒绝网络连接。]
+16:29:26 [INFO] 📥 从 [YouTube · Two Minute Papers] 获取到 0 篇文章
+16:29:27 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+16:29:30 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+16:29:30 [INFO] ✅ 共获取 30 篇去重文章
+16:29:30 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+16:29:52 [INFO] ✅ 发现 6 篇感兴趣的文章，正在生成摘要...
+16:29:58 [INFO] 📊 动态限流: 2 篇 → 推送 2 篇 (惩罚步长=0.02, 阈值=0.5)
+16:29:58 [INFO] 💾 保存了 0 篇新文章（6 篇已存在跳过）
+16:29:58 [INFO] 📭 感兴趣的文章都已推送过
+16:30:41 [INFO] AI 信息助手 v2.1 启动
+16:30:41 [INFO]    模型: qwen2.5:7b
+16:30:41 [INFO]    Ollama: http://localhost:11434
+16:30:41 [DEBUG] Using proactor: IocpProactor
+16:30:41 [INFO] 🔶 系统托盘已启动（右键菜单查看选项）
+16:30:41 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db
+16:30:41 [INFO] 🆕 首次启动，自动执行首次爬取...
+16:30:41 [INFO] ==================================================
+16:30:41 [INFO] 🚀 开始执行一轮信息采集...
+16:30:41 [INFO] ==================================================
+16:30:41 [INFO] 开始爬取 6 个数据源...
+16:30:41 [DEBUG] Importing AvifImagePlugin
+16:30:41 [DEBUG] Importing BlpImagePlugin
+16:30:41 [DEBUG] Importing BmpImagePlugin
+16:30:41 [DEBUG] Importing BufrStubImagePlugin
+16:30:41 [DEBUG] Importing CurImagePlugin
+16:30:41 [DEBUG] Importing DcxImagePlugin
+16:30:41 [DEBUG] Importing DdsImagePlugin
+16:30:41 [DEBUG] Importing EpsImagePlugin
+16:30:41 [DEBUG] Importing FitsImagePlugin
+16:30:41 [DEBUG] Importing FliImagePlugin
+16:30:41 [DEBUG] Importing FpxImagePlugin
+16:30:41 [DEBUG] Image: failed to import FpxImagePlugin: No module named 'olefile'
+16:30:41 [DEBUG] Importing FtexImagePlugin
+16:30:41 [DEBUG] Importing GbrImagePlugin
+16:30:41 [DEBUG] Importing GifImagePlugin
+16:30:41 [DEBUG] Importing GribStubImagePlugin
+16:30:41 [DEBUG] Importing Hdf5StubImagePlugin
+16:30:41 [DEBUG] Importing IcnsImagePlugin
+16:30:41 [DEBUG] Importing IcoImagePlugin
+16:30:41 [DEBUG] Importing ImImagePlugin
+16:30:41 [DEBUG] Importing ImtImagePlugin
+16:30:41 [DEBUG] Importing IptcImagePlugin
+16:30:41 [DEBUG] Importing JpegImagePlugin
+16:30:41 [DEBUG] Importing Jpeg2KImagePlugin
+16:30:41 [DEBUG] Importing McIdasImagePlugin
+16:30:41 [DEBUG] Importing MicImagePlugin
+16:30:41 [DEBUG] Image: failed to import MicImagePlugin: No module named 'olefile'
+16:30:41 [DEBUG] Importing MpegImagePlugin
+16:30:41 [DEBUG] Importing MpoImagePlugin
+16:30:41 [DEBUG] Importing MspImagePlugin
+16:30:41 [DEBUG] Importing PalmImagePlugin
+16:30:41 [DEBUG] Importing PcdImagePlugin
+16:30:41 [DEBUG] Importing PcxImagePlugin
+16:30:41 [DEBUG] Importing PdfImagePlugin
+16:30:41 [DEBUG] Importing PixarImagePlugin
+16:30:41 [DEBUG] Importing PngImagePlugin
+16:30:41 [DEBUG] Importing PpmImagePlugin
+16:30:41 [DEBUG] Importing PsdImagePlugin
+16:30:41 [DEBUG] Importing QoiImagePlugin
+16:30:41 [DEBUG] Importing SgiImagePlugin
+16:30:41 [DEBUG] Importing SpiderImagePlugin
+16:30:41 [DEBUG] Importing SunImagePlugin
+16:30:41 [DEBUG] Importing TgaImagePlugin
+16:30:41 [DEBUG] Importing TiffImagePlugin
+16:30:41 [DEBUG] Importing WebPImagePlugin
+16:30:41 [DEBUG] Importing WmfImagePlugin
+16:30:41 [DEBUG] Importing XbmImagePlugin
+16:30:41 [DEBUG] Importing XpmImagePlugin
+16:30:41 [DEBUG] Importing XVThumbImagePlugin
+16:30:41 [INFO] 📥 从 [TechCrunch AI] 获取到 20 篇文章
+16:30:42 [INFO] 📥 从 [arXiv ML] 获取到 20 篇文章
+16:30:42 [INFO] 📥 从 [arXiv CL] 获取到 20 篇文章
+16:30:43 [WARNING] RSS https://hnrss.org/frontpage?count=15 返回状态 502
+16:30:43 [INFO] 📥 从 [Hacker News Top] 获取到 0 篇文章
+16:30:43 [ERROR] RSS 请求失败 https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg: Cannot connect to host www.youtube.com:443 ssl:default [远程计算机拒绝网络连接。]
+16:30:43 [INFO] 📥 从 [YouTube · Two Minute Papers] 获取到 0 篇文章
+16:30:44 [INFO] 📥 从 [arXiv AI] 获取到 20 篇文章
+16:30:44 [INFO] ✅ 共获取 30 篇去重文章
+16:30:44 [INFO] 🔍 正在评估 30 篇文章的兴趣匹配度（阈值: 0.5）...
+16:32:35 [INFO] AI 信息助手 v2.1 启动
+16:32:35 [INFO]    模型: qwen2.5:7b
+16:32:35 [INFO]    Ollama: http://localhost:11434
+16:32:35 [INFO] 📦 数据库就绪: E:\software code\Visual Stdio Code\AI-information-assistant\AI-assistant\data.db

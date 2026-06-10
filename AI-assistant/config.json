@@ -1,0 +1,70 @@
+{
+  "model": "qwen2.5:7b",
+  "ollama_url": "http://localhost:11434",
+  "check_interval_minutes": 120,
+  "max_articles_per_check": 30,
+  "interest_threshold": 0.5,
+
+  "sources": [
+    {
+      "name": "arXiv AI",
+      "type": "arxiv",
+      "params": {"category": "cs.AI"}
+    },
+    {
+      "name": "arXiv ML",
+      "type": "arxiv",
+      "params": {"category": "cs.LG"}
+    },
+    {
+      "name": "arXiv CL",
+      "type": "arxiv",
+      "params": {"category": "cs.CL"}
+    },
+    {
+      "name": "Hacker News Top",
+      "type": "rss",
+      "params": {"url": "https://hnrss.org/frontpage?count=15"}
+    },
+    {
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "params": {"url": "https://techcrunch.com/category/artificial-intelligence/feed/"}
+    },
+    {
+      "name": "YouTube · Two Minute Papers",
+      "type": "rss",
+      "params": {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg"}
+    }
+  ],
+
+  "interests": {
+    "keywords": {
+      "大语言模型": 1.0,
+      "LLM": 1.0,
+      "AI Agent": 0.9,
+      "RAG": 0.8,
+      "量化推理": 0.7,
+      "模型压缩": 0.6,
+      "Python": 0.5,
+      "机器学习": 0.8,
+      "深度学习": 0.8,
+      "NLP自然语言处理": 0.7,
+      "向量数据库": 0.6,
+      "微调": 0.7,
+      "推理优化": 0.7,
+      "Transformer": 0.7,
+      "开源": 0.5
+    },
+    "exclude_words": ["区块链", "加密货币", "NFT", "元宇宙"],
+    "auto_discover": true
+  },
+
+  "push_limit": {
+    "enabled": true,
+    "penalty_step": 0.02,
+    "base_threshold": 0.50
+  },
+
+  "history_retention_days": 7
+}
